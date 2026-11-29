@@ -1,0 +1,82 @@
+[
+  {"story" : "Conflux",
+    "parts" : [{
+        "id":"1",
+        "title":"Roots",
+        "subtitle":"something",
+        "epigraph":"wasteland somethng",
+        "chapters":[
+                {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter1.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter2.md"
+                },
+                {
+                    "id":"3",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter3.md"
+                },
+                {
+                    "id":"4",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter4.md"
+                },
+                {
+                    "id":"5",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter5.md"
+                },
+                {
+                    "id":"6",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter6.md"
+                },
+                {
+                    "id":"7",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter7.md"
+                },
+                {
+                    "id":"8",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter8.md"
+                },
+                {
+                    "id":"9",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter9.md"
+                },
+                {
+                    "id":"10",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter10.md"
+                },
+                {
+                    "id":"11",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter11.md"
+                },
+                {
+                    "id":"12",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter12.md"
+                },
+                {
+                    "id":"13",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter13.md"
+                },
+                {
+                    "id":"14",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter14.md"
+                },
+                {
+                    "id":"15",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter15.md"
+                },
+                {
+                    "id":"16",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter16.md"
+                },
+                {
+                    "id":"17",
+                    "chapter":"/src/assets/stories/conflux/part 1/chapter17.md"
+                }
+        ]
+    }]
+
+},
+  {"story": "Greater Mankind"}
+]
