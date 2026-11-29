@@ -9,7 +9,6 @@ const allFiles = import.meta.glob('/src/assets/stories/**/*.md', {
 
 export const getChapter = (sIdx, pIdx, cIdx)=>{
 const currentChapter = stories[sIdx].parts[pIdx].chapters[cIdx];
-console.log(stories[sIdx].parts[pIdx].chapters.length)
 const totalChapters = stories[sIdx].parts[pIdx].chapters.length;
 const storyTitle = stories[sIdx].story ;
 const partId = stories[sIdx].parts[pIdx].id;
@@ -21,7 +20,6 @@ const [text, setText] = useState('');
 
 useEffect(() => {
     const loadMd = allFiles[currentChapter.chapter];
-    console.log(currentChapter.chapter)
     if (loadMd) {
       loadMd().then((content) => setText(content));
     }

@@ -1,7 +1,8 @@
 import ReactMarkdown from 'react-markdown';
 import {getChapter} from './getChapter';
 import { useState } from 'react';
-import ChapterList from './chapterList';
+import ChapterList from './ChapterList';
+
 
 
 const Reader = () =>{
@@ -19,6 +20,9 @@ const Reader = () =>{
     function resetChapter(){
       setChapter(0);
     }
+    function getChapterIdx(i){
+      setChapter(i)
+    }
     return(
  
     <div style={{ maxWidth: '700px', margin: '40px auto', padding: '0 20px', lineHeight: '1.7' }}>
@@ -33,7 +37,9 @@ const Reader = () =>{
             <button onClick={()=> prevChapter()}>Previous Chapter</button>
       <button onClick={()=> nextChapter()}>Next Chapter</button>
         <button onClick={()=> resetChapter()}>Go Back To First Chapter</button>
-      <ChapterList/>
+   <ChapterList
+   getChapterIdx ={getChapterIdx}
+   />
     </div>
 
     )
