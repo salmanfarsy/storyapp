@@ -2,9 +2,10 @@
   {"story" : "Conflux",
     "parts" : [{
         "id":"1",
-        "title":"Roots",
-        "subtitle":"something",
-        "epigraph":"wasteland somethng",
+        "title":"Jason",
+        "subtitle":"Roots in Bad Soil",
+        "epigraph":"What are the roots that clutch, what branches grow\nOut of this stony rubbish? Son of man,\nYou cannot say, or guess, for you know only\nA heap of broken images,\n— T. S. Eliot, The Waste Land"
+,
         "chapters":[
                 {
                     "id":"1",

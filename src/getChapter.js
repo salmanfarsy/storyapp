@@ -9,7 +9,14 @@ const allFiles = import.meta.glob('/src/assets/stories/**/*.md', {
 
 export const getChapter = (sIdx, pIdx, cIdx)=>{
 const currentChapter = stories[sIdx].parts[pIdx].chapters[cIdx];
-console.log(stories[sIdx].story)
+console.log(stories[sIdx].parts[pIdx].chapters.length)
+const totalChapters = stories[sIdx].parts[pIdx].chapters.length;
+const storyTitle = stories[sIdx].story ;
+const partId = stories[sIdx].parts[pIdx].id;
+const partTitle = stories[sIdx].parts[pIdx].title;
+const partSubtitle = stories[sIdx].parts[pIdx].subtitle;
+const partEpigraph = stories[sIdx].parts[pIdx].epigraph;
+const chapterId = stories[sIdx].parts[pIdx].chapters[cIdx].id;
 const [text, setText] = useState('');
 
 useEffect(() => {
@@ -18,7 +25,7 @@ useEffect(() => {
     if (loadMd) {
       loadMd().then((content) => setText(content));
     }
-  }, [currentChapter.file]);
+  }, [currentChapter?.chapter]);
 
-return text
+return {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId,totalChapters }
 }
