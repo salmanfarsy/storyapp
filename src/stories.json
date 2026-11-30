@@ -76,7 +76,86 @@
                     "chapter":"/src/assets/stories/conflux/part 1/chapter17.md"
                 }
         ]
-    }]
+    },
+
+{
+        "id":"2",
+        "title":"Black Tortoise ",
+        "subtitle":"What Lives Beneath the Surface",
+        "epigraph":"Phlebas the Phoenician, a fortnight dead,\n Forgot the cry of gulls, and the deep sea swell\n And the profit and loss.\n— T.S. Eliot, The Waste Land"
+,
+        "chapters":[
+                {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter1.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter2.md"
+                },
+                {
+                    "id":"3",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter3.md"
+                },
+                {
+                    "id":"4",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter4.md"
+                },
+                {
+                    "id":"5",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter5.md"
+                },
+                {
+                    "id":"6",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter6.md"
+                },
+                {
+                    "id":"7",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter7.md"
+                },
+                {
+                    "id":"8",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter8.md"
+                },
+                {
+                    "id":"9",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter9.md"
+                },
+                {
+                    "id":"10",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter10.md"
+                },
+                {
+                    "id":"11",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter11.md"
+                },
+                {
+                    "id":"12",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter12.md"
+                },
+                {
+                    "id":"13",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter13.md"
+                },
+                {
+                    "id":"14",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter14.md"
+                },
+                {
+                    "id":"15",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter15.md"
+                },
+                {
+                    "id":"16",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter16.md"
+                },
+                {
+                    "id":"17",
+                    "chapter":"/src/assets/stories/conflux/part 2/chapter17.md"
+                }
+        ]
+    }
+]
 
 },
   {"story": "Greater Mankind"}
