@@ -20,6 +20,7 @@ const Reader = () => {
     partEpigraph,
     chapterId,
     totalChapters,
+    phase
   } = getChapter(storyId, partIdx, chapter);
 
   // Helper to update the URL (which automatically re-renders Reader with the new chapter)
@@ -50,6 +51,7 @@ const Reader = () => {
       <h2>{partTitle}</h2>
       <h3>{partSubtitle}</h3>
       <p style={{ whiteSpace: 'pre-line' }}>{partEpigraph}</p>
+      <h4>{phase? "Phase " + phase  : ' '}</h4>
       <h4>Chapter - {chapterId}</h4>
 
       <ReactMarkdown>{text}</ReactMarkdown>

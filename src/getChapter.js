@@ -16,6 +16,7 @@ const partTitle = stories[sIdx].parts[pIdx].title;
 const partSubtitle = stories[sIdx].parts[pIdx].subtitle;
 const partEpigraph = stories[sIdx].parts[pIdx].epigraph;
 const chapterId = stories[sIdx].parts[pIdx].chapters[cIdx].id;
+const phase = stories[sIdx].parts[pIdx].chapters[cIdx].phase;
 const [text, setText] = useState('');
 useEffect(() => {
     const loadMd = allFiles[currentChapter.chapter];
@@ -26,5 +27,5 @@ useEffect(() => {
     
   }, [currentChapter?.chapter]);
 
-return {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId,totalChapters }
+return {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId,totalChapters, phase }
 }

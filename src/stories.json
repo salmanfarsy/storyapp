@@ -244,6 +244,7 @@
 ,
         "chapters":[    {
                     "id":"1: Rainfall",
+                    "phase":"One : Light City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter1.md"
                 },
                 {
@@ -274,6 +275,7 @@
                     "chapter":"/src/assets/stories/Greater Mankind/chapter8.md"
                 }, {
                     "id":"9: Welcome to the Jungle",
+                    "phase":"Two : Brux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter9.md"
                 },
                 {
@@ -425,6 +427,7 @@
                 },
                 {
                     "id":" 52: Snowfall",
+                    "phase":"Three : The Great Awakening",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter52.md"
                 }, {
                     "id":"53: Dried Blood",
