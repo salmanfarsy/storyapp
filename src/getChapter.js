@@ -17,12 +17,13 @@ const partSubtitle = stories[sIdx].parts[pIdx].subtitle;
 const partEpigraph = stories[sIdx].parts[pIdx].epigraph;
 const chapterId = stories[sIdx].parts[pIdx].chapters[cIdx].id;
 const [text, setText] = useState('');
-
 useEffect(() => {
     const loadMd = allFiles[currentChapter.chapter];
     if (loadMd) {
       loadMd().then((content) => setText(content));
+
     }
+    
   }, [currentChapter?.chapter]);
 
 return {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId,totalChapters }

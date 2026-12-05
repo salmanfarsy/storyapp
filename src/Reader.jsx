@@ -23,10 +23,11 @@ const Reader = () =>{
     function getChapterIdx(i){
       setChapter(i)
     }
+     console.log(chapterId);
     return(
  
     <div style={{ maxWidth: '700px', margin: '40px auto', padding: '0 20px', lineHeight: '1.7' }}>
-      <h1>{storyTitle}-Part: {partId}</h1>
+      <h1>{storyTitle} {partId == 0 ? ` ` : `:Part - ${partId}`}</h1>
       <h2>{partTitle}</h2>
       <h3>{partSubtitle}</h3>
       <p>{partEpigraph}</p>

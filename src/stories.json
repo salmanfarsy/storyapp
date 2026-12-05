@@ -160,12 +160,225 @@
 },
   {"story": "Greater Mankind",
   "parts" : [{
-        "id":"1",
-        "title":"Jason",
-        "subtitle":"Roots in Bad Soil",
-        "epigraph":"What are the roots that clutch, what branches grow\nOut of this stony rubbish? Son of man,\nYou cannot say, or guess, for you know only\nA heap of broken images,\n— T. S. Eliot, The Waste Land"
+        "id":"0",
+        "title":" ",
+        "subtitle":" ",
+        "epigraph":" "
 ,
-        "chapters":[]
+        "chapters":[    {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter1.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter2.md"
+                },
+            
+             {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter3.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter4.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter5.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter6.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter7.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter8.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter9.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter10.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter11.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter12.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter13.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter14.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter15.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter16.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter17.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter18.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter19.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter20.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter21.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter22.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter23.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter24.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter25.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter26.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter27.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter28.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter29.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter30.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter31.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter32.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter33.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter34.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter35.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter36.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter37.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter38.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter39.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter40.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter41.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter42.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter43.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter44.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter45.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter46.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter47.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter48.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter49.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter50.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter51.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter52.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter53.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter54.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter55.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter56.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter57.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter58.md"
+                }, {
+                    "id":"1",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter59.md"
+                },
+                {
+                    "id":"2",
+                    "chapter":"/src/assets/stories/Greater Mankind/chapter60.md"
+                }
+            ]
 
 }]}
 ]
