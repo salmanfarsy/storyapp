@@ -7,7 +7,7 @@ import ChapterList from './ChapterList';
 
 const Reader = () =>{
   const [ chapter, setChapter] = useState(0);
-    const {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId , totalChapters } = getChapter(0, 0, chapter);
+    const {text ,storyTitle , partId, partTitle, partSubtitle, partEpigraph, chapterId , totalChapters } = getChapter(1, 0, chapter);
 
     function nextChapter(){
       if(chapter+1<totalChapters){ setChapter(chapter + 1);}else{alert("reached End of the part")}

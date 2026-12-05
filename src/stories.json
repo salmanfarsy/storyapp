@@ -166,216 +166,216 @@
         "epigraph":" "
 ,
         "chapters":[    {
-                    "id":"1",
+                    "id":"1: Rainfall",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter1.md"
                 },
                 {
-                    "id":"2",
+                    "id":"2: First Drop",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter2.md"
                 },
             
              {
-                    "id":"1",
+                    "id":"3: The Bridge",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter3.md"
                 },
                 {
-                    "id":"2",
+                    "id":"4: Full Circle",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter4.md"
                 }, {
-                    "id":"1",
+                    "id":"5: The Anniversary",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter5.md"
                 },
                 {
-                    "id":"2",
+                    "id":"6: O:K3BW1S",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter6.md"
                 }, {
-                    "id":"1",
+                    "id":" 7: The Paper",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter7.md"
                 },
                 {
-                    "id":"2",
+                    "id":"8: Are You Going to The Brux City?",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter8.md"
                 }, {
-                    "id":"1",
+                    "id":"9: Welcome to the Jungle",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter9.md"
                 },
                 {
-                    "id":"2",
+                    "id":"10: Let It Rain, Make It Flood",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter10.md"
                 }, {
-                    "id":"1",
+                    "id":" 11 : Caveat",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter11.md"
                 },
                 {
-                    "id":"2",
+                    "id":"12: The Flood Beneath",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter12.md"
                 }, {
-                    "id":"1",
+                    "id":"13: Demons?",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter13.md"
                 },
                 {
-                    "id":"2",
+                    "id":"14: Still Waters Run Deep",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter14.md"
                 }, {
-                    "id":"1",
+                    "id":"15: Pancakes and People",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter15.md"
                 },
                 {
-                    "id":"2",
+                    "id":"16: Quiet Currents",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter16.md"
                 }, {
-                    "id":"1",
+                    "id":"17 : Unexpected Entry",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter17.md"
                 },
                 {
-                    "id":"2",
+                    "id":"18 : Threshold Tide",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter18.md"
                 }, {
-                    "id":"1",
+                    "id":"19: Something Hidden Beneath",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter19.md"
                 },
                 {
-                    "id":"2",
+                    "id":"20: Rising Tides",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter20.md"
                 }, {
-                    "id":"1",
+                    "id":"21: 9 + 10",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter21.md"
                 },
                 {
-                    "id":"2",
+                    "id":"22: Conspiracy Theories",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter22.md"
                 }, {
-                    "id":"1",
+                    "id":"23: The Indulge",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter23.md"
                 },
                 {
-                    "id":"2",
+                    "id":"24: Cumulonimbus Clouds",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter24.md"
                 }, {
-                    "id":"1",
+                    "id":"25: Full to the Brim",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter25.md"
                 },
                 {
-                    "id":"2",
+                    "id":"26 : Dam",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter26.md"
                 }, {
-                    "id":"1",
+                    "id":"27: Under Construction",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter27.md"
                 },
                 {
-                    "id":"2",
+                    "id":"28: Clepsydra",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter28.md"
                 }, {
-                    "id":"1",
+                    "id":"29 : Loops of Rain",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter29.md"
                 },
                 {
-                    "id":"2",
+                    "id":"30: Meandering",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter30.md"
                 }, {
-                    "id":"1",
+                    "id":"31: Entering the Blade Arc",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter31.md"
                 },
                 {
-                    "id":"2",
+                    "id":"32: The Forge",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter32.md"
                 }, {
-                    "id":"1",
+                    "id":"33: Amber Green",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter33.md"
                 },
                 {
-                    "id":"2",
+                    "id":"34: Collection",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter34.md"
                 }, {
-                    "id":"1",
+                    "id":"35: Gentle Waves on an Overflowing River",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter35.md"
                 },
                 {
-                    "id":"2",
+                    "id":"36: Sharp as Glass, Sweet as Sugar.",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter36.md"
                 }, {
-                    "id":"1",
+                    "id":"37: The Unexpected Tide",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter37.md"
                 },
                 {
-                    "id":"2",
+                    "id":"38: Another Wave",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter38.md"
                 }, {
-                    "id":"1",
+                    "id":"39: Stargazing",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter39.md"
                 },
                 {
-                    "id":"2",
+                    "id":"40: Looking Up",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter40.md"
                 }, {
-                    "id":"1",
+                    "id":"41: Rainwater Has No Colour",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter41.md"
                 },
                 {
-                    "id":"2",
+                    "id":"42: The Silver Haired Dragon",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter42.md"
                 }, {
-                    "id":"1",
+                    "id":"43: Escape From Lux City",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter43.md"
                 },
                 {
-                    "id":"2",
+                    "id":"44: The Flood",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter44.md"
                 }, {
-                    "id":"1",
+                    "id":"45: No Way to Save Her",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter45.md"
                 },
                 {
-                    "id":"2",
+                    "id":"46: Racing the Flood",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter46.md"
                 }, {
-                    "id":"1",
+                    "id":"47: Still Breathing",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter47.md"
                 },
                 {
-                    "id":"2",
+                    "id":"48: January Embers, My Heart Burns There Too",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter48.md"
                 }, {
-                    "id":"1",
+                    "id":"49: Devon Roy Blaze",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter49.md"
                 },
                 {
-                    "id":"2",
+                    "id":"50: You Are My Special",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter50.md"
                 }, {
-                    "id":"1",
+                    "id":"51: Corvus Abyss: Murder",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter51.md"
                 },
                 {
-                    "id":"2",
+                    "id":" 52: Snowfall",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter52.md"
                 }, {
-                    "id":"1",
+                    "id":"53: Dried Blood",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter53.md"
                 },
                 {
-                    "id":"2",
+                    "id":"54: Snowchild",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter54.md"
                 }, {
-                    "id":"1",
+                    "id":" 55: Corvus Abyss: Roost",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter55.md"
                 },
                 {
-                    "id":"2",
+                    "id":"56 : Black and White, and A Lot of Red",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter56.md"
                 }, {
-                    "id":"1",
+                    "id":"57: Holding Onto the Evaporating Hopes",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter57.md"
                 },
                 {
-                    "id":"2",
+                    "id":"58: The Fun is About to Begin",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter58.md"
                 }, {
-                    "id":"1",
+                    "id":"59: A Dry Letter to Fate",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter59.md"
                 },
                 {
-                    "id":"2",
+                    "id":"60: The First Nexus",
                     "chapter":"/src/assets/stories/Greater Mankind/chapter60.md"
                 }
             ]

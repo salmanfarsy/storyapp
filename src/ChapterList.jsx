@@ -3,7 +3,7 @@ import { getChapter } from "./getChapter";
 
 const ChapterList = ({getChapterIdx}) =>{
     const [idx, setIdx] = useState(0);
-const {text, totalChapters} = getChapter(0, 0, idx);
+const {text, totalChapters} = getChapter(1, 0, idx);
 function chapterIdx (i){
 setIdx(i)
 getChapterIdx(i)
