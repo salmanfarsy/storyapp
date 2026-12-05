@@ -1,0 +1,30 @@
+var e=`By the time Ethan came back down from the terrace, the argument had already collapsed under its own weight. What remained was the usual quiet, stretched thin and pretending to be normal.\r
+He ate quickly, the kind of meal that existed only to stop hunger, not to be remembered. He washed his hands in the small sink, wiped them on his jeans, and got ready without looking at the room too much. Some places felt heavier when you acknowledged them.\r
+He changed his shirt, checked his pockets, and slipped on his worn shoes by the door. His mother was asleep again, her breathing uneven but steady enough to pass as peace.\r
+Ethan paused for a moment, then opened the door and stepped out of the apartment. He didn’t look back. He already knew exactly what would be there.\r
+\r
+I walk down the road toward work, the evening air still warm and smelling faintly of dust and fuel. This part of the walk always gives me time to think, whether I want it or not.\r
+I live in Ferrumvil. It’s the kind of city that feels planned on paper and then forgotten halfway through. My school sits right in the center, like everything is supposed to pass through it at some point. To the east, the city thins out into forest—real trees, not the decorative kind. To the west, there’s the police station, solid and permanent, like it expects trouble and plans to outlive it.\r
+I live north of the school, in a part of the city people only notice when they have a reason to leave it. And my job is far from all of that, out near the highway at the edge of Ferrumvil, where the city quietly gives up and lets the road take over. That’s where I’m headed every evening, walking away from the center like I belong on the margins.\r
+By the time I reach my destination, the road is louder and the air smells like fuel and fried food. The building rises up near the highway like it’s trying to look respectable while minding its own business.\r
+It’s called Hotel Tributary. The name sounds fancy enough to fool people from a distance. On the ground floor, there’s a casino, and inside that, a restaurant that never really closes—just slows down when it gets bored. That’s where I work.\r
+I’m a waiter. Not the kind who remembers faces or jokes with customers. I bring food, take plates away, and try not to think about the money changing hands at the tables a few meters from me. The casino hums, the restaurant pretends it’s normal, and I move between them like I’m part of the furniture.\r
+I clock in, tie my apron, and step into the restaurant like I belong there. Plates move, orders get called out, and the casino noise leaks in through the walls like a bad habit. I start working on autopilot—tables, trays, polite nods. Nothing special. That’s how I like it.\r
+Then the room shifts. Not loudly. Just enough that people straighten their backs.\r
+Mr. Silas Vane walks in. Owner of the hotel. He doesn’t come around often, which is probably why everyone suddenly remembers how to stand properly. He looks around the restaurant, slow and calm, like he already knows what he’ll find. When his eyes land on me, he smiles.\r
+“Ethan,” he says, like my name is something he’s been keeping safe..\r
+He pats my shoulder before moving on, and for a second, I feel like I’ve just been acknowledged by someone important. Then the noise comes back, and I’m just a waiter again—carrying plates, smiling when necessary, wondering why kindness in this place feels heavier than suspicion.\r
+By the time my shift ends, the lights feel harsher and my feet feel older than they should. I untie my apron, clock out, and step back outside, where the night has fully settled in. The casino keeps humming behind me, like it doesn’t care who leaves as long as someone stays.\r
+The walk home is always the same and never quite comfortable. At this hour, some of the roads are almost empty, stretched long and quiet under flickering streetlights. I’d be lying if I said I never feel a little afraid. Silence has a way of making you imagine things.\r
+Still, I don’t worry too much. I don’t carry much cash, and my phone isn’t exactly worth risking prison over. If someone tried to rob me, they’d probably feel disappointed. That thought helps more than it should.\r
+By the time I reach home, the building is half asleep. I unlock the door quietly with my key and step inside, careful not to wake the room. My mother is sleeping, her chest rising and falling unevenly but steadily enough to let me breathe easier.\r
+I drop my bag, wash my hands, and go straight to the corner. The turtle is waiting, or at least pretending it isn’t. I feed it slowly, watching it move with the same patience it always has. It’s strange how comforting routine can be when nothing else is.\r
+This is basically my daily life. Eat dinner. Sit with my books. Read until my eyes get tired or my brain gives up—usually before the homework is actually finished. Then I fall asleep knowing tomorrow’s teacher won’t care why the work is half done.\r
+Uncle Zev comes by once a day, usually earlier. After that, he heads out to work as a night watchman. We pass each other like shifts changing. That’s how this house survives—by never fully resting.\r
+Time slipped forward without asking permission. The room dimmed, the street noise thinned, and the apartment settled into its familiar stillness.\r
+Ethan lay on his bed with a book resting open on his face, one hand still gripping the edge as if he had planned to keep reading and simply failed mid-thought. His breathing slowed, uneven at first, then steady. Across from him, his mother slept on, turned slightly away, wrapped in the same blanket she always used.\r
+In the corner, the turtle moved inside its glass tank, slow and deliberate. The walls around it were clear, close, and inescapable. It circled the same small space it always did, unaware of how little room it had, unaware that there was anything beyond the glass at all.\r
+The light from the window faded completely.\r
+The apartment remained.\r
+And so did Ethan—resting, contained, waiting for morning.\r
+`;export{e as default};
