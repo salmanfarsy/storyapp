@@ -1,5 +1,32 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  width: 100%;
+}
 button{
   margin: 5px;
   cursor: pointer;
   font-size: 15px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    background-color: #d6d6d6;
+    border-bottom: 1px solid #757575;
+    padding: 10px;
+    width: 100%;
+}
+a{
+  text-decoration: none;
+  color: #333;
+}
+header a{
+  margin: 0 10px;
 }

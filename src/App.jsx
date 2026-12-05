@@ -14,7 +14,7 @@ function App() {
    return (
 <Routes>
   <Route path="/" element={<Home />} />
-  <Route path="/reader" element={<Reader />} />
+<Route path="/:storyId/:partIdx/:chapterIdx" element={<Reader />} />
 </Routes>
   );
 }

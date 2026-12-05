@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { getChapter } from "./getChapter";
+import { useParams } from "react-router";
 
 const ChapterList = ({getChapterIdx}) =>{
     const [idx, setIdx] = useState(0);
-const {text, totalChapters} = getChapter(1, 0, idx);
+    const { storyId, partIdx} = useParams();
+const {text, totalChapters} = getChapter(storyId, partIdx, idx);
 function chapterIdx (i){
 setIdx(i)
 getChapterIdx(i)
