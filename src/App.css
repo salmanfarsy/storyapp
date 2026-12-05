@@ -7,12 +7,17 @@ body{
   font-family: Arial, sans-serif;
   line-height: 1.6;
   background-color: #f4f4f4;
+  color:black;
   width: 100%;
+}
+h1{
+  color:black
 }
 button{
   margin: 5px;
   cursor: pointer;
   font-size: 15px;
+  padding: 10px;
 }
 header{
     display: flex;
@@ -26,7 +31,33 @@ header{
 a{
   text-decoration: none;
   color: #333;
+  cursor: pointer;
 }
 header a{
   margin: 0 10px;
+}
+.button{
+   display:flex;
+  justify-content:center;
+}
+.button a{
+  font-size: 20px;
+  background:linear-gradient(to right, #000000, #5f5f5f);
+  padding: 5% 10%;
+  margin: 10px;
+  color: #fff;
+  box-shadow: 0 0 5px black;
+ 
+}
+.modal{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
 }
